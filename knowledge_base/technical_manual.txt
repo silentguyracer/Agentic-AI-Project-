@@ -1,0 +1,36 @@
+=======================================
+ABC TECHNOLOGIES - TECHNICAL MANUAL
+=======================================
+
+1. TROUBLESHOOTING CRASHES
+---------------------------
+1.1 Application Crash on File Upload
+- Symptom: The application freezes or completely crashes when a user attempts to upload a file (e.g., invoice, profile photo, or document).
+- Root Cause: This is usually caused by:
+  a) Missing temp directory: The application is configured to write temporary files to a path that does not exist.
+  b) Permissions issue: The application process does not have read/write access to the temp directory.
+  c) Exceeded file size limit: The uploaded file exceeds the configured maximum size (default 50MB in `config.yaml`).
+- Resolution Steps:
+  1. Verify the `paths.temp_dir` configuration in the `config.yaml` file.
+  2. Ensure that the directory exists on the server/local disk. If it is missing, create it manually.
+  3. Change directory permissions using `chmod 755 <temp_dir>` on Linux or by checking Folder Properties -> Security on Windows to ensure the application has write access.
+  4. Ensure the file size is under the 50MB limit. If larger files must be supported, increase the `upload_limit` parameter in `config.yaml` and restart the service.
+
+2. INSTALLATION ISSUES
+----------------------
+2.1 Prerequisites
+- Node.js version 18.x or Python 3.10+ (depending on module).
+- SQLite 3.x for local database hosting.
+2.2 Setup Errors
+- Error: "Database connection failed"
+  - Cause: SQLite database path in `.env` is invalid or points to a read-only directory.
+  - Fix: Verify the `DATABASE_URL` value. Ensure the directory path exists and the process has write permissions.
+
+3. LOGIN AND CONFIGURATION PROBLEMS
+------------------------------------
+3.1 Active Directory / SSO Login Failure
+- Cause: Incorrect client secret or LDAP URL configuration.
+- Fix: Access `/config/sso` console using local admin credentials and verify credentials against active directory domain.
+3.2 Configuration Files
+- Main configurations are located in `config.yaml` in the app's root directory.
+- Database credentials and API keys are loaded via the `.env` file in the root directory.

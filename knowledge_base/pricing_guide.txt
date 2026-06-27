@@ -1,0 +1,48 @@
+====================================
+ABC TECHNOLOGIES - PRICING GUIDE
+====================================
+
+ABC Technologies offers four flexible subscription tiers tailored to businesses of all sizes. All plans are billed monthly or annually (with a 20% discount on annual subscriptions).
+
+1. BASIC PLAN
+-------------
+- Price: $29 / month (billed monthly) or $23 / month (billed annually)
+- Best for: Small teams, freelancers, and startups.
+- Features:
+  - Up to 5 user accounts.
+  - Core business management module (leads and contacts).
+  - Standard email support (24-hour response time).
+  - 10 GB secure cloud storage.
+  - Basic dashboard and monthly activity reports.
+
+2. PROFESSIONAL PLAN (PRO PLAN) - *Most Popular*
+------------------------------------------------
+- Price: $79 / month (billed monthly) or $63 / month (billed annually)
+- Best for: Growing businesses and expanding teams.
+- Features:
+  - Up to 20 user accounts.
+  - Full CRM and lead tracking.
+  - Invoice and billing integration.
+  - Priority email and chat support (4-hour response time).
+  - 100 GB secure cloud storage.
+  - Advanced reporting and customizable real-time analytics dashboards.
+  - Integration with third-party apps (e.g., Slack, Quickbooks).
+
+3. ENTERPRISE PLAN
+------------------
+- Price: $199 / month (billed monthly) or $159 / month (billed annually)
+- Best for: Large enterprises requiring scale, security, and dedicated support.
+- Features:
+  - Unlimited user accounts.
+  - Dedicated Account Manager.
+  - 24/7 phone, email, and live chat priority support.
+  - 1 TB secure cloud storage (expandable).
+  - Custom API access and webhooks.
+  - Enterprise-grade security (SSO, SAML, advanced audit logs).
+  - Custom integrations and on-boarding assistance.
+
+4. CUSTOM/ISV PLAN
+------------------
+- Price: Custom pricing (contact Sales at sales@abctech.com for a quote)
+- Best for: Large organizations, SaaS providers, and white-label distributors.
+- Features: Custom SLAs, dedicated server hosting, and tailor-made development.

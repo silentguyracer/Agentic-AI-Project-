@@ -1,0 +1,34 @@
+=========================================
+ABC TECHNOLOGIES - COMPANY POLICY DOCUMENT
+=========================================
+
+1. REFUND POLICY (High-Risk Request)
+-------------------------------------
+- Customers are eligible for a full refund of their current billing cycle if a refund request is made within 14 days of the purchase or auto-renewal date.
+- Refund requests made after 14 days are subject to partial refunds (pro-rated based on unused days) or a credit note, depending on the circumstances.
+- All refund requests must be verified by the Billing Support Agent and then routed to a human supervisor for final review and approval. No refunds can be approved automatically.
+- Compensation requests (such as service credits or fee waivers due to downtime) are also categorized as high-risk and require human supervisor approval.
+
+2. SUBSCRIPTION CANCELLATION POLICY (High-Risk Request)
+--------------------------------------------------------
+- Customers can request subscription cancellation at any time. The cancellation will take effect at the end of the current billing cycle, and access will remain active until then.
+- When a cancellation request is received, the support agent must gather the reason for cancellation (e.g., pricing, feature mismatch, technical difficulties).
+- Immediate cancellations with a partial refund must follow the Refund Policy.
+- All subscription cancellations are high-risk operations and must be routed to a human supervisor for approval before the cancellation is finalized and confirmed to the customer.
+
+3. ACCOUNT CLOSURE & DELETION POLICY (High-Risk Request)
+---------------------------------------------------------
+- Account closure refers to the permanent deletion of customer profiles, historical data, and subscriptions.
+- To prevent accidental loss of data, account closure requests are high-risk operations and must be processed manually.
+- Before closure, the Account Support Agent must verify that there are no active billing subscriptions or outstanding invoices.
+- All account closure requests require a human supervisor's review and approval.
+
+4. COMPENSATION & COURTESY CREDITS (High-Risk Request)
+------------------------------------------------------
+- Courtesy credits or service credits can be offered if a customer experiences significant service disruption or unresolved technical issues.
+- Support agents can draft a compensation offer, but it must be approved by a human supervisor before it is presented to the customer.
+
+5. ESCALATION TO MANAGEMENT (High-Risk Request)
+------------------------------------------------
+- If a customer is highly dissatisfied, demands to speak with a manager, or threatens legal action, the agent must mark the ticket for escalation.
+- Escalation to management is a high-risk request that requires a human supervisor's approval to transfer the case to the appropriate management queue.

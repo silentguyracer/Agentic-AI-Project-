@@ -1,0 +1,35 @@
+======================================
+ABC TECHNOLOGIES - FAQ DOCUMENT
+======================================
+
+1. ACCOUNT AND PROFILE MANAGEMENT
+---------------------------------
+Q: I forgot my account password. How do I reset it?
+A: You can easily reset your account password by following these steps:
+   1. Open the login page of your ABC Technologies application.
+   2. Click the "Forgot Password?" link below the login form.
+   3. Enter your registered email address and click "Send Reset Link".
+   4. Check your email inbox (and spam folder) for a password reset email.
+   5. Click the link in the email, enter your new password, confirm it, and click "Reset Password".
+   6. Return to the login page and sign in using your new credentials.
+
+Q: How do I update my profile information?
+A: To update your profile:
+   1. Log in and go to "Settings" from the top-right user menu.
+   2. Select "Profile Profile/Settings".
+   3. Update your name, email, contact details, or profile picture.
+   4. Click "Save Changes". Note: Email updates require email verification.
+
+Q: How do I activate or deactivate my account?
+A: To activate an account, check the activation link sent to your registered email. To deactivate, go to Account Settings -> Deactivate Account. Note that permanent deletion (account closure) must be processed by Support (which requires a human supervisor's review).
+
+2. SALES AND BILLING FAQs
+-------------------------
+Q: Do you offer a free trial?
+A: Yes! We offer a 14-day free trial on our Basic and Professional plans. No credit card is required to sign up for the trial.
+
+Q: Can I change my subscription plan?
+A: Absolutely. You can upgrade or downgrade your plan at any time through the Billing page in your portal. Upgrades are applied immediately and pro-rated, while downgrades take effect at the end of your current billing cycle.
+
+Q: What payment methods do you accept?
+A: We accept all major credit cards (Visa, MasterCard, American Express, Discover), PayPal, and wire transfers for annual enterprise contracts.
